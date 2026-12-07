@@ -73,7 +73,11 @@ SORT_MEMBER_DOCS       = NO
 # Spexygen: spexy style
 #---------------------------------------------------------------------------
 HTML_EXTRA_STYLESHEET  = $(SPEXYGEN)/spexy.css
-HTML_EXTRA_FILES       = $(SPEXYGEN)/image-preview.js
+HTML_EXTRA_FILES       = $(SPEXYGEN)/image-preview.js \
+                         $(SPEXYGEN)/fonts/inter-roman-latin.woff2 \
+                         $(SPEXYGEN)/fonts/inter-italic-latin.woff2 \
+                         $(SPEXYGEN)/fonts/inter-roman-latin-ext.woff2 \
+                         $(SPEXYGEN)/fonts/inter-italic-latin-ext.woff2
 DISABLE_INDEX          = NO
 GENERATE_TREEVIEW      = YES
 PAGE_OUTLINE_PANEL     = YES
